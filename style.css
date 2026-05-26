@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b132b;
+    color: #6fffe9;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+}
+
+canvas {
+    background-color: #1c2541;
+    border: 3px solid #5bc0be;
+    border-radius: 8px;
+    cursor: crosshair;
+    box-shadow: 0 0 20px rgba(91, 192, 190, 0.5);
+}
